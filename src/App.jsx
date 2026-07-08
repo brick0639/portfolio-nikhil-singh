@@ -1,4 +1,5 @@
 import React from 'react'
+import './App.css'
 import Header from './Components/Header'
 import Footer from './Components/Footer'
 import { Route, Routes } from 'react-router-dom'
@@ -9,14 +10,16 @@ import Details from './Pages/Details'
 
 function App() {
   return (
-    <div>
+    <div className="app-shell">
       <Header />
-      <Routes>
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/education" element={<Education />} />
-        <Route path="/certificates" element={<Certificates />} />
-        <Route path="/" element={<Details />} />
-      </Routes>
+      <main className="page-content">
+        <Routes>
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/education" element={<Education />} />
+          <Route path="/certificates" element={<Certificates />} />
+          <Route path="/" element={<Details />} />
+        </Routes>
+      </main>
       <Footer />
     </div>
   )

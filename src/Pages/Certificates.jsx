@@ -1,157 +1,39 @@
-import React from "react";
+import React from 'react'
 
 function Certificates() {
   return (
-    <div
-      style={{
-        backgroundColor: "#f3f4f6",
-        minHeight: "100vh",
-        padding: "30px",
-      }}
-    >
-      <h1
-        style={{
-          textAlign: "center",
-          color: "#1f2937",
-          marginBottom: "40px",
-        }}
-      >
-        My Certificates
-      </h1>
+    <section className="page-shell">
+      <h1 className="page-title">My Certificates</h1>
 
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(2, 1fr)",
-          gap: "30px",
-        }}
-      >
-        {/* Certificate 1 */}
-        <div
-          style={{
-            backgroundColor: "#e8f1ff",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
-            textAlign: "center",
-          }}
-        >
-          <img
-            src="https://certifier.io/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fcertifier%2Fimage%2Fupload%2Fv1693771574%2Fsmall_55_participation_modern_pink_landscape_2e80d516ad.jpg&w=3840&q=100"
-            alt="Certificate"
-            style={{
-              width: "120px",
-              height: "120px",
-              marginBottom: "20px",
-            }}
-          />
+      <div className="page-grid-2">
 
-          <h2 style={{ color: "#1f2937" }}>
-            Web Development Certificate
-          </h2>
+        <article className="cert-card cert-card--orange">
+          <div className="cert-icon"><h1>🌐</h1></div>
+          <h2>Web Development</h2>
+          <p>Completed training in HTML, CSS, JavaScript, and responsive web design.</p>
+        </article>
 
-          <p>
-            Successfully completed a Web Development course covering
-            HTML, CSS, JavaScript, and responsive web design.
-          </p>
+        <article className="cert-card cert-card--blue">
+          <div className="cert-icon"><h1>⚛️</h1></div>
+          <h2>React Development</h2>
+          <p>Learned React fundamentals including components, hooks, routing, and UI design.</p>
+        </article>
 
-        </div>
+        <article className="cert-card cert-card--green">
+          <div className="cert-icon"><h1>☁️</h1></div>
+          <h2>AWS Cloud Fundamentals</h2>
+          <p>Gained knowledge of EC2, S3, and basic cloud deployment concepts.</p>
+        </article>
 
-        {/* Certificate 2 */}
-        <div
-          style={{
-            backgroundColor: "#e8f1ff",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
-            textAlign: "center",
-          }}
-        >
-          <img
-            src="https://template.canva.com/EAFMchGNQ3g/2/0/800w-kRk1cJ0JlrA.jpg"
-            alt="Certificate"
-            style={{
-              width: "120px",
-              height: "120px",
-              marginBottom: "20px",
-            }}
-          />
+        <article className="cert-card cert-card--amber">
+          <div className="cert-icon"><h1>💊</h1></div>
+          <h2>Pharmacy Studies (BPharma)</h2>
+          <p>Academic coursework and knowledge in pharmaceutical sciences and drug studies.</p>
+        </article>
 
-          <h2 style={{ color: "#1f2937" }}>
-            Java Programming
-          </h2>
-
-          <p>
-            Completed Java Programming with concepts of OOP,
-            Collections, Exception Handling, and File Handling.
-          </p>
-
-        </div>
-
-        {/* Certificate 3 */}
-        <div
-          style={{
-            backgroundColor: "#e8f1ff",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
-            textAlign: "center",
-          }}
-        >
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSehG864y5Kxn27dOp12NmS0rXh0PbgXaKi3DMb81v5MdlWiP7SJKxUlPfb&s=10"
-            alt="Certificate"
-            style={{
-              width: "120px",
-              height: "120px",
-              marginBottom: "20px",
-            }}
-          />
-
-          <h2 style={{ color: "#1f2937" }}>
-            Python Programming
-          </h2>
-
-          <p>
-            Learned Python fundamentals, data structures,
-            object-oriented programming, and automation.
-          </p>
-
-        </div>
-
-        {/* Certificate 4 */}
-        <div
-          style={{
-            backgroundColor: "#e8f1ff",
-            borderRadius: "12px",
-            padding: "20px",
-            boxShadow: "0 4px 10px rgba(0,0,0,0.15)",
-            textAlign: "center",
-          }}
-        >
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJZRvQIm-q67Lemtcy8KgQgJTZHXg7WDRAYv_hezEaUw&s"
-            alt="Certificate"
-            style={{
-              width: "120px",
-              height: "120px",
-              marginBottom: "20px",
-            }}
-          />
-
-          <h2 style={{ color: "#1f2937" }}>
-            React Development
-          </h2>
-
-          <p>
-            Gained practical experience in React, components,
-            hooks, routing, and state management.
-          </p>
-
-        </div>
       </div>
-    </div>
-  );
+    </section>
+  )
 }
 
-export default Certificates;
+export default Certificates

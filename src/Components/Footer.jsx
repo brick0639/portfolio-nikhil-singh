@@ -1,25 +1,26 @@
 import React from 'react'
 
 function Footer() {
-    return (
-        <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(2, 1fr)',
-            gap: '20px',
-            padding: '20px',
-            backgroundColor: '#1f2937',
-            color: 'white',
-            borderRadius: '10px',
-            margin: '20px',
-            boxShadow: '0 4px 10px rgba(0, 0, 0, 0.3)',
-            alignItems: 'center'
-        }}>
-            <p style={{ margin: 0, textAlign: 'center' }}>GitHub: https://github.com/tdynasty19-tech</p>
-            <p style={{ margin: 0, textAlign: 'center' }}>LinkedIn: https://www.linkedin.com/in/nikhil-tiwari-b6963437a/</p>
-            <p style={{ margin: 0, textAlign: 'center' }}>Email: t.dynasty19@gmail.com</p>
-            <p style={{ margin: 0, textAlign: 'center' }}>Phone: +91 9667229978</p>
-        </div>
-    )
+  return (
+    <footer className="footer">
+      <div className="footer-card">
+        <h4>GitHub</h4>
+        <p>https://github.com/brick0639</p>
+      </div>
+      <div className="footer-card">
+        <h4>LinkedIn</h4>
+        <p>www.linkedin.com/in/nikhil-singh-4bb740318</p>
+      </div>
+      <div className="footer-card">
+        <h4>Email</h4>
+        <p>nikhil930555@gmail.com</p>
+      </div>
+      <div className="footer-card">
+        <h4>Phone</h4>
+        <p>+91 9305557138</p>
+      </div>
+    </footer>
+  )
 }
 
 export default Footer
